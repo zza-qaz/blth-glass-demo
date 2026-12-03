@@ -297,7 +297,7 @@ public class MainActivity extends Activity {
         list.addView(label("全量房间"));
         int[] rooms = {21669525, 31306322, 2059863, 12345678, 88990011};
         for (int i = 0; i < rooms.length; i++) {
-            list.addView(listRow(list, "房间 " + rooms[i], i % 2 == 0 ? "在播" : "未开播"));
+            list.addView(listRow("房间 " + rooms[i], i % 2 == 0 ? "在播" : "未开播"));
         }
         list.addView(note("一行一个房间号，逐个发完。"));
         p.addView(list);
@@ -583,7 +583,7 @@ public class MainActivity extends Activity {
         return row;
     }
 
-    private View listRow(LinearLayout parent, String title, String status) {
+    private View listRow(String title, String status) {
         LinearLayout row = new LinearLayout(this);
         row.setOrientation(LinearLayout.HORIZONTAL);
         row.setGravity(Gravity.CENTER_VERTICAL);
